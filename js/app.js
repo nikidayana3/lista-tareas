@@ -26,4 +26,36 @@ function actualizarProgreso() {
   porcentaje.textContent = porcentajeCompletado + " % completado";
 }
 
+function agregarTarea() {
+  const texto = inputTarea.value.trim();
+
+  if (texto === "") {
+    mensajeError.textContent = "Escribe una tarea válida.";
+    return;
+  }
+
+  mensajeError.textContent = "";
+
+  const li = document.createElement("li");
+
+  const span = document.createElement("span");
+  span.textContent = texto;
+
+  const btnCompletar = document.createElement("button");
+  btnCompletar.textContent = "Completar";
+  btnCompletar.classList.add("btn-completar");
+
+  const btnEliminar = document.createElement("button");
+  btnEliminar.textContent = "Eliminar";
+  btnEliminar.classList.add("btn-eliminar");
+
+  li.append(span, btnCompletar, btnEliminar);
+  lista.append(li);
+
+  inputTarea.value = "";
+  actualizarProgreso();
+}
+
+btnAgregar.addEventListener("click", agregarTarea);
+
 actualizarProgreso();
