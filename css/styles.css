@@ -76,3 +76,54 @@ h1 {
   color: #d32f2f;
   font-size: 14px;
 }
+
+.lista {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0 0;
+}
+
+.lista li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.lista li span {
+  flex: 1;
+  word-break: break-word;
+}
+
+.lista li button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.btn-completar {
+  background-color: #1976d2;
+}
+
+.btn-eliminar {
+  background-color: #e53935;
+}
+
+.completada {
+  background-color: #e8f5e9;
+}
+
+.completada span {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.lista li button:disabled {
+  background-color: #ddd;
+  color: #888;
+  cursor: not-allowed;
+}
