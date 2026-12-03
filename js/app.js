@@ -8,6 +8,7 @@ const completadas = document.querySelector("#completadas");
 const pendientes = document.querySelector("#pendientes");
 const barraRelleno = document.querySelector("#barra-relleno");
 const porcentaje = document.querySelector("#porcentaje");
+const mensajeVacio = document.querySelector("#mensaje-vacio");
 
 function actualizarProgreso() {
   const totalTareas = lista.querySelectorAll("li").length;
@@ -24,6 +25,12 @@ function actualizarProgreso() {
   pendientes.textContent = tareasPendientes;
   barraRelleno.style.width = porcentajeCompletado + "%";
   porcentaje.textContent = porcentajeCompletado + " % completado";
+
+  if (totalTareas === 0) {
+    mensajeVacio.hidden = false;
+  } else {
+    mensajeVacio.hidden = true;
+  }
 }
 
 function agregarTarea() {

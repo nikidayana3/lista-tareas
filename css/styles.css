@@ -131,3 +131,9 @@ h1 {
 .completada .btn-completar {
   background-color: #757575;
 }
+
+.vacio {
+  text-align: center;
+  color: #888;
+  font-size: 14px;
+}
