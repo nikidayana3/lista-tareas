@@ -32,3 +32,47 @@ h1 {
   font-size: 14px;
   color: #555;
 }
+
+.barra {
+  height: 10px;
+  margin-top: 10px;
+  background-color: #e5e7eb;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.barra-relleno {
+  height: 100%;
+  width: 0%;
+  background-color: #1976d2;
+}
+
+.formulario {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.formulario input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.formulario button {
+  padding: 12px 30px;
+  border: none;
+  border-radius: 4px;
+  background-color: #1976d2;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.error {
+  color: #d32f2f;
+  font-size: 14px;
+}
