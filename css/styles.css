@@ -127,3 +127,7 @@ h1 {
   color: #888;
   cursor: not-allowed;
 }
+
+.completada .btn-completar {
+  background-color: #757575;
+}

@@ -69,8 +69,14 @@ lista.addEventListener("click", function (evento) {
   const li = boton.closest("li");
 
   if (boton.classList.contains("btn-completar")) {
-    li.classList.add("completada");
-    boton.disabled = true;
+    li.classList.toggle("completada");
+
+    if (li.classList.contains("completada")) {
+      boton.textContent = "Desmarcar";
+    } else {
+      boton.textContent = "Completar";
+    }
+
     actualizarProgreso();
   }
 
