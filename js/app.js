@@ -58,4 +58,20 @@ function agregarTarea() {
 
 btnAgregar.addEventListener("click", agregarTarea);
 
+lista.addEventListener("click", function (evento) {
+  const boton = evento.target;
+  const li = boton.closest("li");
+
+  if (boton.classList.contains("btn-completar")) {
+    li.classList.add("completada");
+    boton.disabled = true;
+    actualizarProgreso();
+  }
+
+  if (boton.classList.contains("btn-eliminar")) {
+    li.remove();
+    actualizarProgreso();
+  }
+});
+
 actualizarProgreso();
