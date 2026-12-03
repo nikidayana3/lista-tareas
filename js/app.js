@@ -58,6 +58,12 @@ function agregarTarea() {
 
 btnAgregar.addEventListener("click", agregarTarea);
 
+inputTarea.addEventListener("keydown", function (evento) {
+  if (evento.key === "Enter") {
+    agregarTarea();
+  }
+});
+
 lista.addEventListener("click", function (evento) {
   const boton = evento.target;
   const li = boton.closest("li");
